@@ -13,3 +13,9 @@ graphify-out/
 *.sqlite
 audit*.jsonl
 results/transcripts/*.jsonl
+.env.*
+!.env.example
+node_modules/
+settings.local.json
+*.pem
+*.key
