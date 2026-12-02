@@ -1,6 +1,19 @@
 # Decisions
 
 One line for each choice: the options weighed and the reason.
+New entries use the numbered format, newest on top, right after the --- line.
+
+---
+
+## D-001: December 2026 cleanup
+- Date: 2026-12-02
+- Status: Accepted
+- Decision: December 2026 cleanup: standard files, CI checks, fixes listed in PR.
+- Why: Every repo gets the same agent rules (AGENTS.md), a runbook, a scope file for agent and model work, line-ending rules and a secret scan in CI. Agents and the owner find the same things in the same place.
+- Options we skipped: Leave the repo as it was (no shared rules, no secret scan in CI). Rewrite the README by hand (it would break the generated blocks and the README tests).
+- Undo cost: low. Revert the merge commit.
+
+## Earlier choices (2026-11-23 build)
 
 | Date | Decision | Options weighed | Reason |
 | --- | --- | --- | --- |

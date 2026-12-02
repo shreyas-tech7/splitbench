@@ -6,7 +6,7 @@ splitbench tests when splitting work across several agents beats one agent, when
 
 ## Status
 
-v0.1.0-rc1 on branch `claude/project-thread-mok4pw`. The full study ran with the scripted model. No free-model run happened, because the build machine had no provider key (see BLOCKERS.md).
+Maintain. Finished portfolio piece. v0.1.0-rc1 is merged to `main`, the repo is public and CI is green. The full study ran with the scripted model. No free-model run happened, because the build machine had no provider key (see BLOCKERS.md).
 
 ## Stack
 
@@ -53,3 +53,9 @@ superpowers (plans, TDD, debugging, verification, code review), ponytail princip
 ## Do not read
 
 `.venv/`, `results/transcripts/`, `results/cache/`, `docs/build/BUILD_PROMPT.md` unless you need the brief.
+
+## Next work
+
+- Run the study once in record mode with a free model and a key the owner adds (BLOCKERS.md).
+- Tag v0.1.0-rc1 if wanted (owner step).
+- Append runs with a trailing-newline guard so a cut line never merges with the next run.

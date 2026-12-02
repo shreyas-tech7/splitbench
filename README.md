@@ -164,6 +164,16 @@ The run appends to `results/runs-scripted-v1-heldout.jsonl` and skips finished r
 
 Record mode stores every request and response under `results/cache/`. Replay mode reads only the cache and fails on a request it has not seen. [docs/DEMO.md](docs/DEMO.md) shows a real terminal session.
 
+## Status, tests and upkeep
+
+- **Status:** finished portfolio piece, in maintenance. CI runs on every push and pull request.
+- **Test:** `./init.sh` installs, lints, checks links and runs every test offline. `.venv/bin/splitbench readme --check` and `.venv/bin/splitbench check-frozen` confirm the generated blocks and the frozen data.
+- **Deploy:** nothing to host. It is a command-line benchmark you install from the repo.
+- **Env vars:** only record mode reads a key, `GROQ_API_KEY` or `OPENROUTER_API_KEY`. Names are in [.env.example](.env.example).
+- **Folders:** `src/splitbench/` (package), `tests/`, `data/` (frozen), `results/`, `scripts/`, `docs/`, `evals/`.
+- **Known issues:** see [Limits](#limits) below and [BLOCKERS.md](BLOCKERS.md).
+- **For agents and maintainers:** [AGENTS.md](AGENTS.md), [RUNBOOK.md](RUNBOOK.md), [SCOPE.md](SCOPE.md).
+
 ## Limits
 
 - **No LLM ran yet.** Every number above comes from the scripted model. A free model will make mistakes that the scripted model never makes, such as wrong arithmetic or a malformed action. Record and replay are built and tested against a local fake server, but no free provider answered from the build machine.
