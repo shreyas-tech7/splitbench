@@ -1,0 +1,12 @@
+# Normalize line endings to LF in the repo.
+* text=auto eol=lf
+
+# Binary files: no line-ending changes, no text diffs.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.pdf binary
+*.gz binary
